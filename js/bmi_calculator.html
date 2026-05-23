@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>bmi</title>
+</head>
+<body>
+	<input type="number" id="weight" placeholder="Enter your weight in kg">
+	<input type="number" id="height" placeholder="Enter your height in cm">
+	<input type="button" value="check bmi" onclick="checkbmi()">
+	<div id="result"></div>
+</body>
+<script>
+	function checkbmi() {
+		var weight = parseFloat(document.getElementById('weight').value);
+		var height = parseFloat(document.getElementById('height').value);
+		var result = weight/(height * height);
+		if (result < 24) {
+			document.getElementById('result').innerHTML="Your bmi is healthy weight range.";
+		}else if (result < 10 ) {
+			document.getElementById('result').innerHTML="Your bmi is overweight ram.";
+		}
+	}
+</script>
+</html>

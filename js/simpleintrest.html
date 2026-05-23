@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>simple interst</title>
+</head>
+<body>
+   <input type="number" name="princeple amount" placeholder="Enter your princeple amount" id="princeple_amount">
+   <input type="number" name="time" placeholder="Enter your time" id="time">
+   <input type="number" name="rate" placeholder="Enter your rate of interst" id="rate"><br>
+   <input type="button" value="simple interst" onclick="simpleIntrest()">
+   <div id="result"></div>
+</body>
+<script>
+	function simpleIntrest() {
+		var p = document.getElementById("princeple_amount").value;
+		var t = document.getElementById("time").value;
+		var r = document.getElementById("rate").value;
+		var s = parseFloat(p*t*r)/100;
+		var amount = parseFloat(p) +s;
+		document.getElementById("result").innerHTML="simple Interest is"+s+"<br> Need to return amount"+amount;
+	}
+</script>
+</html>
